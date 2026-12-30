@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:1a0000,100:FF0033&height=230&section=header&text=JephMD&fontSize=110&fontColor=FF0033&fontAlignY=36&animation=fadeIn&desc=Hacker%20%E2%80%A2%20Developer%20%E2%80%A2%20Tech%20Creator&descAlignY=60&descSize=18" width="100%" alt="JephMD — Hacker • Developer • Tech Creator" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a0a0a,100:1f1f1f&height=240&section=header&text=JephMD&fontSize=100&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Hacker%20%E2%80%A2%20Developer%20%E2%80%A2%20Tech%20Creator&descAlignY=70&descSize=18" width="100%" alt="JephMD — Hacker • Developer • Tech Creator" />
 
 <a href="https://www.youtube.com/@JephMD">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FF0033&center=true&vCenter=true&width=800&height=60&lines=root%40jephmd%3A~%24+whoami;JephMD+%2F%2F+Tech+Creator+%26+Developer;Aprende+tecnolog%C3%ADa+paso+a+paso;Programaci%C3%B3n+%C2%B7+Linux+%C2%B7+Automatizaci%C3%B3n+%C2%B7+Android" alt="JephMD — Tech Creator & Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=root%40jephmd%3A~%24+whoami;JephMD+%2F%2F+Tech+Creator+%26+Developer;Aprende+tecnolog%C3%ADa+paso+a+paso;Programaci%C3%B3n+%C2%B7+Linux+%C2%B7+Automatizaci%C3%B3n+%C2%B7+Android" alt="JephMD — Tech Creator & Developer" />
 </a>
 
 <br/>
@@ -15,9 +15,9 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Suscriptores-6.9K%2B-000000?style=for-the-badge&logo=youtube&labelColor=FF0033&logoColor=white" alt="Suscriptores de YouTube" />
-<img src="https://img.shields.io/github/followers/JephMD?style=for-the-badge&logo=github&label=Seguidores&labelColor=FF0033&color=000000&logoColor=white" alt="Seguidores de GitHub" />
-<img src="https://komarev.com/ghpvc/?username=JephMD&label=Visitas&color=FF0033&style=for-the-badge" alt="Visitas del perfil" />
+<img src="https://img.shields.io/badge/Suscriptores-6.9K%2B-000000?style=for-the-badge&logo=youtube&labelColor=FFFFFF&logoColor=FF0000" alt="Suscriptores de YouTube" />
+<img src="https://img.shields.io/github/followers/JephMD?style=for-the-badge&logo=github&label=Seguidores&labelColor=FFFFFF&color=000000&logoColor=000000" alt="Seguidores de GitHub" />
+<img src="https://komarev.com/ghpvc/?username=JephMD&label=Visitas&color=000000&style=for-the-badge" alt="Visitas del perfil" />
 
 </div>
 
@@ -69,6 +69,8 @@ Serie completa de **Máquina Virtual** — de la V1 a la V7:
 
 **¿Te gustó el contenido?** Suscríbete al canal y activa la campana 🔔
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0033,55:1a0000,100:000000&height=120&section=footer" width="100%" alt="Footer" />
+<br/><br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1f1f,55:0a0a0a,100:000000&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
