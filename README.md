@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:001a0a,100:00FF41&height=230&section=header&text=JephMD&fontSize=110&fontColor=00FF41&fontAlignY=36&animation=fadeIn&desc=Hacker%20%E2%80%A2%20Developer%20%E2%80%A2%20Tech%20Creator&descAlignY=60&descSize=18" width="100%" alt="JephMD — Hacker • Developer • Tech Creator" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:1a0000,100:FF0033&height=230&section=header&text=JephMD&fontSize=110&fontColor=FF0033&fontAlignY=36&animation=fadeIn&desc=Hacker%20%E2%80%A2%20Developer%20%E2%80%A2%20Tech%20Creator&descAlignY=60&descSize=18" width="100%" alt="JephMD — Hacker • Developer • Tech Creator" />
 
 <a href="https://www.youtube.com/@JephMD">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00FF41&center=true&vCenter=true&width=800&height=60&lines=root%40jephmd%3A~%24+whoami;JephMD+%2F%2F+Tech+Creator+%26+Developer;Aprende+tecnolog%C3%ADa+paso+a+paso;Programaci%C3%B3n+%C2%B7+Linux+%C2%B7+Automatizaci%C3%B3n+%C2%B7+Android" alt="JephMD — Tech Creator & Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FF0033&center=true&vCenter=true&width=800&height=60&lines=root%40jephmd%3A~%24+whoami;JephMD+%2F%2F+Tech+Creator+%26+Developer;Aprende+tecnolog%C3%ADa+paso+a+paso;Programaci%C3%B3n+%C2%B7+Linux+%C2%B7+Automatizaci%C3%B3n+%C2%B7+Android" alt="JephMD — Tech Creator & Developer" />
 </a>
 
 <br/>
@@ -15,39 +15,11 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Suscriptores-6.9K%2B-000000?style=for-the-badge&logo=youtube&logoColor=FF0000&labelColor=00FF41" alt="Suscriptores de YouTube" />
-<img src="https://img.shields.io/badge/V%C3%ADdeos-75%2B-000000?style=for-the-badge&logo=youtube&logoColor=FF0000&labelColor=00FF41" alt="Vídeos publicados" />
-<img src="https://komarev.com/ghpvc/?username=JephMD&label=Visitantes&color=00FF41&style=for-the-badge" alt="Visitantes del perfil" />
+<img src="https://img.shields.io/badge/Suscriptores-6.9K%2B-000000?style=for-the-badge&logo=youtube&labelColor=FF0033&logoColor=white" alt="Suscriptores de YouTube" />
+<img src="https://img.shields.io/github/followers/JephMD?style=for-the-badge&logo=github&label=Seguidores&labelColor=FF0033&color=000000&logoColor=white" alt="Seguidores de GitHub" />
+<img src="https://komarev.com/ghpvc/?username=JephMD&label=Visitas&color=FF0033&style=for-the-badge" alt="Visitas del perfil" />
 
 </div>
-
----
-
-## `$ whoami`
-
-```console
-jephmd@github:~$ whoami
-
-  JephMD  ::  Tech Creator & Developer
-
-jephmd@github:~$ cat mision.txt
-  "Enseñar tecnología y programación paso a paso, sin rodeos."
-
-jephmd@github:~$ ./status.sh
-  [✓] Sistemas operativos ......... ONLINE
-  [✓] Nuevos tutoriales ........... CARGANDO...
-  [✓] Ganas de aprender ........... INFINITAS
-```
-
-Soy **JephMD**, creador de contenido y desarrollador. Comparto tutoriales de tecnología y programación para que cualquiera pueda dominar su PC, optimizar sus sistemas y llevar sus proyectos al siguiente nivel — desde cero y en español.
-
-- 🐧 **Programación en PC y Linux** — scripting, herramientas y desarrollo.
-- ☁️ **Máquinas virtuales y Cloud PC** — crea tu propia PC gamer en la nube, gratis.
-- ⚙️ **Scripts y automatización** — flujos de trabajo más rápidos y eficientes.
-- 📱 **Optimización de sistemas y Android** — rendimiento, apps de código abierto y más.
-- 🎮 **Gaming en la nube** — juega desde cualquier dispositivo, sin límites.
-
-> 💡 *"Aprende, crea y comparte."*
 
 ---
 
@@ -71,23 +43,17 @@ Soy **JephMD**, creador de contenido y desarrollador. Comparto tutoriales de tec
 
 ## `$ cat ./contenido_destacado`
 
-Tutoriales y proyectos del canal — **más de 6.9K suscriptores** y **75+ vídeos** sobre tecnología en español:
+Serie completa de **Máquina Virtual** — de la V1 a la V7:
 
-| 🎬 Vídeo destacado | 👁️ |
-|:--|--:|
-| **[¡CREA TU PC GAMER EN LA NUBE GRATIS! \| Máquina Virtual V7 (2026)](https://www.youtube.com/watch?v=7dKMspmlNSQ)** | 68K |
-| **[JUEGA JUEGOS AAA GRATIS en un TELÉFONO de CARTÓN! 🔥 Hasta 6 HORAS al DÍA](https://www.youtube.com/watch?v=OM2ZTXn0ACo)** | 10K |
-| **[El fin de OpenCode: lo que está pasando es preocupante](https://www.youtube.com/watch?v=i-SaCErCQEA)** | 18K |
-| **[¡Crea tu PROPIO servidor de Minecraft 24/7 GRATIS desde tu CELULAR!](https://www.youtube.com/watch?v=UGwr_o3HbQQ)** | 6.7K |
-| **[5 Apps de Código Abierto que Deberías Conocer](https://www.youtube.com/watch?v=ROKCPQtfjyc)** | 4.8K |
-
-<div align="center">
-
-<a href="https://www.youtube.com/@JephMD">
-  <img src="https://img.shields.io/badge/Ver%20todo%20el%20contenido-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Ver todo el contenido" />
-</a>
-
-</div>
+| Versión | Vídeo |
+|:--:|:--|
+| 🖥️ **V1** | [Convierte GitHub en una PC Virtual \[v1\] con Windows 10 (Guía Completa)](https://www.youtube.com/watch?v=JiFhZXbz2b8) |
+| ⚡ **V2** | [Crea tu PC Virtual SIN LAG en la Nube! Gratis, \[v2\] FPS Mejorados y Juega con Mandos 🎮](https://www.youtube.com/watch?v=QPN-mbHQuVk) |
+| 💻 **V3** | [PC VIRTUAL GRATIS 16GB RAM \[v3\] Máquina Virtual Windows 11 ONLINE sin LAG](https://www.youtube.com/watch?v=6KDdo7-oPvY) |
+| 🚀 **V4** | [No pude crear mi MÁQUINA VIRTUAL v4 con RTX 4090... hasta que ESTO pasó 😱 \| v4 Project](https://www.youtube.com/watch?v=gb99CxjTLdg) |
+| 🎮 **V5** | [Crea tu PROPIA PC Gamer en la NUBE GRATIS (2026) \| Máquina Virtual V5 + Steam + 800 FPS 😱](https://www.youtube.com/watch?v=zkxQ1IQ--7M) |
+| 🔥 **V6** | [¡CREA tu PROPIA PC Gamer en la NUBE GRATIS! (2026) \| Máquina Virtual V6 + RTX 3060 + Steam 😱](https://www.youtube.com/watch?v=QNXgIHYMDbw) |
+| 🏆 **V7** | [¡CREA TU PC GAMER EN LA NUBE GRATIS! \| Máquina Virtual V7 (2026)](https://www.youtube.com/watch?v=7dKMspmlNSQ) |
 
 ---
 
@@ -103,6 +69,6 @@ Tutoriales y proyectos del canal — **más de 6.9K suscriptores** y **75+ víde
 
 **¿Te gustó el contenido?** Suscríbete al canal y activa la campana 🔔
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,55:001a0a,100:000000&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0033,55:1a0000,100:000000&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
